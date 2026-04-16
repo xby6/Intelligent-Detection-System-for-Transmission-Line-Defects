@@ -1,0 +1,108 @@
+# =========================
+# Node / Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+*/node_modules/
+dist/
+frontend/build/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Python / Backend / Algo
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+.env.*.local
+*.env
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Runtime / Upload / Results
+# =========================
+upload_file/
+uploads/
+media/
+results/
+tmp/
+temp/
+
+# =========================
+# Model weights / large binary
+# =========================
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.bin
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# =========================
+# Database / local data
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+
+# Project-specific large/generated files
+frontend/node_modules/
+frontend/dist/
+Intelligent Detection System for Transmission Line Defects-server/wheels/
+Intelligent Detection System for Transmission Line Defects-server/model/
+Intelligent Detection System for Transmission Line Defects-server/mmcv/mmcv/_ext.cp311-win_amd64.pyd
+backend/logs/
